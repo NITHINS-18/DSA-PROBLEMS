@@ -13,6 +13,9 @@ class Solution {
             sum2=0;
            }
         }  
-        return sum1 >= 0 ? total : -1;
+        if(sum1<0){
+            return -1;
+        }
+        return total;
     }
 }
